@@ -1,0 +1,701 @@
+{
+  "items": [
+    {
+      "id": "gh-release:longbridge/nsh:nightly:2026-12-09",
+      "kind": "release",
+      "source": "GitHub",
+      "repo": "longbridge/nsh",
+      "title": "nsh nightly 2026-12-09 (3e06f36)",
+      "url": "https://github.com/longbridge/nsh/releases/tag/nightly",
+      "summary": "The latest main, built 2026-12-09 from 3e06f36. It is rebuilt every night that main changes.",
+      "published_at": "2026-12-09T06:50:30Z"
+    },
+    {
+      "id": "gh-release:longbridge/nsh:v0.9.0:2026-12-09",
+      "kind": "release",
+      "source": "GitHub",
+      "repo": "longbridge/nsh",
+      "title": "nsh v0.9.0",
+      "url": "https://github.com/longbridge/nsh/releases/tag/v0.9.0",
+      "summary": "NSH 0.9 makes Rust and TSX speak one API and makes apps faster and smaller at real-world size. Rust now uses the same names as TSX, the old aliases are removed, and checks that us…",
+      "published_at": "2026-12-09T05:36:51Z"
+    },
+    {
+      "id": "devto:5200236",
+      "kind": "article",
+      "source": "dev.to",
+      "title": "Native Shell (nsh) vs Flutter: my piano app's player rewritten in Rust and timed on 5 devices",
+      "url": "https://dev.to/guillaume_fortin/native-shell-nsh-vs-flutter-my-piano-apps-player-rewritten-in-rust-and-timed-on-5-devices-a34",
+      "summary": "I build a piano-learning app in Flutter. Notes fall onto a keyboard, a staff scrolls under a cursor,...",
+      "published_at": "2026-12-06T20:56:01Z"
+    },
+    {
+      "id": "gh-repo:Ackites/NTV",
+      "kind": "repo",
+      "source": "GitHub",
+      "repo": "Ackites/NTV",
+      "title": "Ackites/NTV",
+      "url": "https://github.com/Ackites/NTV",
+      "summary": "Android video-on-demand aggregator built on Native Shell (NSH): a minimal TSX + Rust framework where the media library, playback sources, web resolvers and themes are all plugins.",
+      "published_at": "2026-12-04T20:04:54Z"
+    },
+    {
+      "id": "gh-release:longbridge/nsh:v0.8.1:2026-12-04",
+      "kind": "release",
+      "source": "GitHub",
+      "repo": "longbridge/nsh",
+      "title": "nsh v0.8.1",
+      "url": "https://github.com/longbridge/nsh/releases/tag/v0.8.1",
+      "summary": "A patch release on top of v0.8.0: 108 performance and bug fixes from main, with no new public API and no breaking changes.",
+      "published_at": "2026-12-04T08:59:11Z"
+    },
+    {
+      "id": "gh-release:native-shell/nsh-icon:v0.2.4:2026-12-03",
+      "kind": "release",
+      "source": "GitHub",
+      "repo": "native-shell/nsh-icon",
+      "title": "v0.2.4",
+      "url": "https://github.com/native-shell/nsh-icon/releases/tag/v0.2.4",
+      "summary": "- Web apps no longer pull SVG parsing into their WebAssembly runtime. nsh-icon now turns on nsh-core's svg feature for native targets only; in the browser, NSH draws SVG itself, s…",
+      "published_at": "2026-12-03T15:30:23Z"
+    },
+    {
+      "id": "gh-repo:hu568/dsh-native",
+      "kind": "repo",
+      "source": "GitHub",
+      "repo": "hu568/dsh-native",
+      "title": "hu568/dsh-native",
+      "url": "https://github.com/hu568/dsh-native",
+      "summary": "DSH, natively — a ~2600-line coding agent for Native Shell (NSH) apps: agent loop + 7 tools, no plugins, no dynamic loading.",
+      "published_at": "2026-12-03T14:43:16Z"
+    },
+    {
+      "id": "gh-repo:shixiaozhong/VeloFiles",
+      "kind": "repo",
+      "source": "GitHub",
+      "repo": "shixiaozhong/VeloFiles",
+      "title": "shixiaozhong/VeloFiles",
+      "url": "https://github.com/shixiaozhong/VeloFiles",
+      "summary": "Fast, lightweight native Windows file explorer built with NSH & Rust — tabs, dual pane, File Shelf, Git overlays, 3D/PDF Quick Look, virtual archives, DiskTree & zero-UAC NTFS sea…",
+      "published_at": "2026-12-02T16:53:02Z"
+    },
+    {
+      "id": "gh-release:native-shell/nsh-icon:v0.2.3:2026-12-02",
+      "kind": "release",
+      "source": "GitHub",
+      "repo": "native-shell/nsh-icon",
+      "title": "v0.2.3",
+      "url": "https://github.com/native-shell/nsh-icon/releases/tag/v0.2.3",
+      "summary": "Full Changelog: https://github.com/huacnlee/nsh-icon/compare/v0.2.2...v0.2.3",
+      "published_at": "2026-12-02T05:58:25Z"
+    },
+    {
+      "id": "gh-release:native-shell/nsh-system-controls:v0.2.0:2026-12-02",
+      "kind": "release",
+      "source": "GitHub",
+      "repo": "native-shell/nsh-system-controls",
+      "title": "v0.2.0",
+      "url": "https://github.com/native-shell/nsh-system-controls/releases/tag/v0.2.0",
+      "summary": "Requires NSH 0.8. On NSH 0.7, stay on nsh-system-controls 0.1.",
+      "published_at": "2026-12-02T05:36:37Z"
+    },
+    {
+      "id": "gh-release:native-shell/nsh-oauth2:v0.2.0:2026-12-02",
+      "kind": "release",
+      "source": "GitHub",
+      "repo": "native-shell/nsh-oauth2",
+      "title": "v0.2.0",
+      "url": "https://github.com/native-shell/nsh-oauth2/releases/tag/v0.2.0",
+      "summary": "Requires NSH 0.8. On NSH 0.7, stay on nsh-oauth2 0.1.",
+      "published_at": "2026-12-02T05:36:35Z"
+    },
+    {
+      "id": "gh-release:longbridge/nsh:v0.8.0:2026-12-02",
+      "kind": "release",
+      "source": "GitHub",
+      "repo": "longbridge/nsh",
+      "title": "nsh v0.8.0",
+      "url": "https://github.com/longbridge/nsh/releases/tag/v0.8.0",
+      "summary": "A large release: 558 pull requests since v0.7.0 from 64 contributors (fixes already shipped in v0.7.1 and v0.7.2 are included). Highlights are spreadsheet-style DataTable selectio…",
+      "published_at": "2026-12-02T03:07:07Z"
+    },
+    {
+      "id": "gh-repo:yerly-tech/nsh-screen-guard",
+      "kind": "repo",
+      "source": "GitHub",
+      "repo": "yerly-tech/nsh-screen-guard",
+      "title": "yerly-tech/nsh-screen-guard",
+      "url": "https://github.com/yerly-tech/nsh-screen-guard",
+      "summary": "Keep sensitive Native Shell screens out of screenshots, recordings and tapjacking (an nshm).",
+      "published_at": "2026-12-01T11:55:55Z"
+    },
+    {
+      "id": "gh-repo:realmorrisliu/nsh-ui-sdk",
+      "kind": "repo",
+      "source": "GitHub",
+      "repo": "realmorrisliu/nsh-ui-sdk",
+      "title": "realmorrisliu/nsh-ui-sdk",
+      "url": "https://github.com/realmorrisliu/nsh-ui-sdk",
+      "summary": "Composable headless UI behaviors and semantic runtime Agent Bridge for Native Shell (NSH) — TSX nshm + Rust crates",
+      "published_at": "2026-12-01T10:19:48Z"
+    },
+    {
+      "id": "hn:50681742",
+      "kind": "news",
+      "source": "Hacker News",
+      "title": "Native Shell",
+      "url": "https://nsh.dev/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50681742",
+      "summary": "7 points · 3 comments",
+      "published_at": "2026-11-28T20:34:00Z"
+    },
+    {
+      "id": "gh-repo:HenryZhang-ZHY/si",
+      "kind": "repo",
+      "source": "GitHub",
+      "repo": "HenryZhang-ZHY/si",
+      "title": "HenryZhang-ZHY/si",
+      "url": "https://github.com/HenryZhang-ZHY/si",
+      "summary": "si — 红利股季线买点 + 均线背离盯盘工具（Native Shell + stock-sdk + shadcn-nsh）",
+      "published_at": "2026-11-28T09:37:42Z"
+    },
+    {
+      "id": "gh-release:native-shell/nsh-system-controls:v0.1.0:2026-11-27",
+      "kind": "release",
+      "source": "GitHub",
+      "repo": "native-shell/nsh-system-controls",
+      "title": "v0.1.0",
+      "url": "https://github.com/native-shell/nsh-system-controls/releases/tag/v0.1.0",
+      "summary": "First release of nsh-system-controls, an nshm with the system's own segmented control, switch and date and time picker for Native Shell (NSH) apps, from Rust and TSX.",
+      "published_at": "2026-11-27T15:10:30Z"
+    },
+    {
+      "id": "gh-release:native-shell/nsh-oauth2:v0.1.0:2026-11-27",
+      "kind": "release",
+      "source": "GitHub",
+      "repo": "native-shell/nsh-oauth2",
+      "title": "v0.1.0",
+      "url": "https://github.com/native-shell/nsh-oauth2/releases/tag/v0.1.0",
+      "summary": "First release of nsh-oauth2, an nshm that runs OAuth 2 sign-in sessions for Native Shell (NSH) apps, from Rust and TSX.",
+      "published_at": "2026-11-27T05:38:28Z"
+    },
+    {
+      "id": "gh-release:longbridge/nsh:v0.7.2:2026-11-27",
+      "kind": "release",
+      "source": "GitHub",
+      "repo": "longbridge/nsh",
+      "title": "nsh v0.7.2",
+      "url": "https://github.com/longbridge/nsh/releases/tag/v0.7.2",
+      "summary": "This is a patch release on top of v0.7.1. It fixes a Windows abort when opening a URL or showing a notification, a macOS timer that could spin the main thread, and two 0.7 regress…",
+      "published_at": "2026-11-27T04:28:40Z"
+    },
+    {
+      "id": "gh-repo:native-shell/nsh-oauth2",
+      "kind": "repo",
+      "source": "GitHub",
+      "repo": "native-shell/nsh-oauth2",
+      "title": "native-shell/nsh-oauth2",
+      "url": "https://github.com/native-shell/nsh-oauth2",
+      "summary": "OAuth 2 sign-in sessions for Native Shell (NSH) apps, as an nshm: ASWebAuthenticationSession on iOS, Custom Tab on Android, the system browser on the desktops.",
+      "published_at": "2026-11-27T02:59:22Z"
+    },
+    {
+      "id": "gh-repo:caoxing9/nsh-shadcn",
+      "kind": "repo",
+      "source": "GitHub",
+      "repo": "caoxing9/nsh-shadcn",
+      "title": "caoxing9/nsh-shadcn",
+      "url": "https://github.com/caoxing9/nsh-shadcn",
+      "summary": "shadcn/ui for NSH (Native Shell), in Rust: the same components and look, on native views",
+      "published_at": "2026-11-26T11:28:25Z"
+    },
+    {
+      "id": "gh-repo:longbridge/nsh-longbridge",
+      "kind": "repo",
+      "source": "GitHub",
+      "repo": "longbridge/nsh-longbridge",
+      "title": "longbridge/nsh-longbridge",
+      "url": "https://github.com/longbridge/nsh-longbridge",
+      "summary": "A component library for NSH (Native Shell) apps: one Rust implementation for TSX and Rust apps, with a neutral look customizable through design tokens.",
+      "published_at": "2026-11-26T11:15:50Z"
+    },
+    {
+      "id": "gh-release:longbridge/nsh:v0.7.1:2026-11-25",
+      "kind": "release",
+      "source": "GitHub",
+      "repo": "longbridge/nsh",
+      "title": "nsh v0.7.1",
+      "url": "https://github.com/longbridge/nsh/releases/tag/v0.7.1",
+      "summary": "This is a patch release on top of v0.7.0. It fixes the Windows title bar accent color leaking into window content, and brings canvas panning, sound playback and media linking fixe…",
+      "published_at": "2026-11-25T18:01:07Z"
+    },
+    {
+      "id": "gh-release:native-shell/nsh-icon:v0.2.2:2026-11-25",
+      "kind": "release",
+      "source": "GitHub",
+      "repo": "native-shell/nsh-icon",
+      "title": "v0.2.2",
+      "url": "https://github.com/native-shell/nsh-icon/releases/tag/v0.2.2",
+      "summary": "Full Changelog: https://github.com/huacnlee/nsh-icon/compare/v0.2.1...v0.2.2",
+      "published_at": "2026-11-25T06:40:51Z"
+    },
+    {
+      "id": "gh-release:native-shell/nsh-icon:v0.2.1:2026-11-25",
+      "kind": "release",
+      "source": "GitHub",
+      "repo": "native-shell/nsh-icon",
+      "title": "v0.2.1",
+      "url": "https://github.com/native-shell/nsh-icon/releases/tag/v0.2.1",
+      "summary": "Full Changelog: https://github.com/huacnlee/nsh-icon/compare/v0.2.0...v0.2.1",
+      "published_at": "2026-11-25T06:19:30Z"
+    },
+    {
+      "id": "gh-release:native-shell/nsh-icon:v0.2.0:2026-11-25",
+      "kind": "release",
+      "source": "GitHub",
+      "repo": "native-shell/nsh-icon",
+      "title": "v0.2.0",
+      "url": "https://github.com/native-shell/nsh-icon/releases/tag/v0.2.0",
+      "summary": "Full Changelog: https://github.com/huacnlee/nsh-icon/compare/v0.1.0...v0.2.0",
+      "published_at": "2026-11-25T06:02:37Z"
+    },
+    {
+      "id": "hn:50638541",
+      "kind": "news",
+      "source": "Hacker News",
+      "title": "Native Shell v0.7.0 Released",
+      "url": "https://nsh.dev/releases/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50638541",
+      "summary": "4 points · 0 comments",
+      "published_at": "2026-11-25T04:39:28Z"
+    },
+    {
+      "id": "gh-release:native-shell/nsh-icon:v0.1.0:2026-11-25",
+      "kind": "release",
+      "source": "GitHub",
+      "repo": "native-shell/nsh-icon",
+      "title": "v0.1.0",
+      "url": "https://github.com/native-shell/nsh-icon/releases/tag/v0.1.0",
+      "summary": "Full Changelog: https://github.com/huacnlee/nsh-icon/commits/v0.1.0",
+      "published_at": "2026-11-25T04:03:03Z"
+    },
+    {
+      "id": "gh-release:longbridge/nsh:v0.7.0:2026-11-25",
+      "kind": "release",
+      "source": "GitHub",
+      "repo": "longbridge/nsh",
+      "title": "nsh v0.7.0",
+      "url": "https://github.com/longbridge/nsh/releases/tag/v0.7.0",
+      "summary": "A large release: 606 pull requests since v0.6.0 from 76 contributors (fixes already shipped in v0.6.1 are included). Highlights are independent desktop windows with app quit modes…",
+      "published_at": "2026-11-25T03:11:42Z"
+    },
+    {
+      "id": "gh-repo:native-shell/nsh-icon",
+      "kind": "repo",
+      "source": "GitHub",
+      "repo": "native-shell/nsh-icon",
+      "title": "native-shell/nsh-icon",
+      "url": "https://github.com/native-shell/nsh-icon",
+      "summary": "Icons for NSH apps with popular icon sets.",
+      "published_at": "2026-11-25T01:09:09Z"
+    },
+    {
+      "id": "gh-repo:richerfu/nsh-ghostty",
+      "kind": "repo",
+      "source": "GitHub",
+      "repo": "richerfu/nsh-ghostty",
+      "title": "richerfu/nsh-ghostty",
+      "url": "https://github.com/richerfu/nsh-ghostty",
+      "summary": "ibghostty-vt terminal emulation engine for NSH",
+      "published_at": "2026-11-24T15:00:07Z"
+    },
+    {
+      "id": "gh-repo:richerfu/nsh-music",
+      "kind": "repo",
+      "source": "GitHub",
+      "repo": "richerfu/nsh-music",
+      "title": "richerfu/nsh-music",
+      "url": "https://github.com/richerfu/nsh-music",
+      "summary": "Cross-platform native music player built with Rust and NSH, featuring extensible JS plugins and OS-native media controls.",
+      "published_at": "2026-11-24T12:31:08Z"
+    },
+    {
+      "id": "hn:50619138",
+      "kind": "news",
+      "source": "Hacker News",
+      "title": "Native Shell – Write only TSX and ship native clients that keep pace with Rust",
+      "url": "https://nsh.dev/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50619138",
+      "summary": "2 points · 0 comments",
+      "published_at": "2026-11-23T20:55:29Z"
+    },
+    {
+      "id": "gh-repo:sandogeek/cursor-byok-next",
+      "kind": "repo",
+      "source": "GitHub",
+      "repo": "sandogeek/cursor-byok-next",
+      "title": "sandogeek/cursor-byok-next",
+      "url": "https://github.com/sandogeek/cursor-byok-next",
+      "summary": "Bring your own model APIs to Grok Build (formerly Cursor): a Rust local takeover with an NSH desktop UI",
+      "published_at": "2026-11-23T12:50:46Z"
+    },
+    {
+      "id": "gh-repo:yerlytech/a2ui-nsh",
+      "kind": "repo",
+      "source": "GitHub",
+      "repo": "yerlytech/a2ui-nsh",
+      "title": "yerlytech/a2ui-nsh",
+      "url": "https://github.com/yerlytech/a2ui-nsh",
+      "summary": "An A2UI 1.0 renderer for Native Shell (nsh): agent-described interfaces as native controls on desktop, web and terminal",
+      "published_at": "2026-11-23T11:03:48Z"
+    },
+    {
+      "id": "hn:50610064",
+      "kind": "news",
+      "source": "Hacker News",
+      "title": "Native Shell: Build once, native UI everywhere",
+      "url": "https://nsh.dev/versions/main/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50610064",
+      "summary": "4 points · 1 comments",
+      "published_at": "2026-11-23T10:57:08Z"
+    },
+    {
+      "id": "gh-release:longbridge/nsh:v0.6.1:2026-11-20",
+      "kind": "release",
+      "source": "GitHub",
+      "repo": "longbridge/nsh",
+      "title": "nsh v0.6.1",
+      "url": "https://github.com/longbridge/nsh/releases/tag/v0.6.1",
+      "summary": "Native apps using SVG files through asset! or assets! now get a build error explaining which platform feature to enable. SVG remains optional. Runtime URLs are checked when loaded.",
+      "published_at": "2026-11-20T03:52:35Z"
+    },
+    {
+      "id": "gh-repo:huacnlee/mahjong",
+      "kind": "repo",
+      "source": "GitHub",
+      "repo": "huacnlee/mahjong",
+      "title": "huacnlee/mahjong",
+      "url": "https://github.com/huacnlee/mahjong",
+      "summary": "基于 NSH 开发的四川麻将血战到底",
+      "published_at": "2026-11-19T10:52:52Z"
+    },
+    {
+      "id": "gh-repo:huacnlee/brewman",
+      "kind": "repo",
+      "source": "GitHub",
+      "repo": "huacnlee/brewman",
+      "title": "huacnlee/brewman",
+      "url": "https://github.com/huacnlee/brewman",
+      "summary": "A native macOS app for managing Homebrew packages, built with NSH.",
+      "published_at": "2026-11-19T05:39:17Z"
+    },
+    {
+      "id": "gh-release:longbridge/nsh:v0.6.0:2026-11-18",
+      "kind": "release",
+      "source": "GitHub",
+      "repo": "longbridge/nsh",
+      "title": "nsh v0.6.0",
+      "url": "https://github.com/longbridge/nsh/releases/tag/v0.6.0",
+      "summary": "A large release: 457 commits since v0.5.1 from 60+ contributors. Highlights are native mobile controls (Switch, DateTimePicker, system context menus and share sheet, iOS sheet det…",
+      "published_at": "2026-11-18T03:40:12Z"
+    },
+    {
+      "id": "gh-repo:native-shell/nsh-omarchy",
+      "kind": "repo",
+      "source": "GitHub",
+      "repo": "native-shell/nsh-omarchy",
+      "title": "native-shell/nsh-omarchy",
+      "url": "https://github.com/native-shell/nsh-omarchy",
+      "summary": "Build Omarchy style looks for NSH apps.",
+      "published_at": "2026-11-17T10:30:05Z"
+    },
+    {
+      "id": "gh-repo:flmn/ePubViewer",
+      "kind": "repo",
+      "source": "GitHub",
+      "repo": "flmn/ePubViewer",
+      "title": "flmn/ePubViewer",
+      "url": "https://github.com/flmn/ePubViewer",
+      "summary": "使用 NSH 开发的极简 ePub 文件浏览器",
+      "published_at": "2026-11-15T13:29:33Z"
+    },
+    {
+      "id": "gh-repo:KOPZWMZ/nsh_erika",
+      "kind": "repo",
+      "source": "GitHub",
+      "repo": "KOPZWMZ/nsh_erika",
+      "title": "KOPZWMZ/nsh_erika",
+      "url": "https://github.com/KOPZWMZ/nsh_erika",
+      "summary": "Native Shell (NSH) 的原生视频组件：把 erika 播放内核桥接成 `erika.video`。硬解 + libass 字幕 + 弹幕，Linux 走 dma-buf、Windows 走 D3D11 共享纹理，画面不经过 CPU 回读。",
+      "published_at": "2026-11-15T11:43:24Z"
+    },
+    {
+      "id": "gh-release:longbridge/nsh:v0.5.1:2026-11-14",
+      "kind": "release",
+      "source": "GitHub",
+      "repo": "longbridge/nsh",
+      "title": "nsh v0.5.1",
+      "url": "https://github.com/longbridge/nsh/releases/tag/v0.5.1",
+      "summary": "NSH 0.5.1 is a patch release of 0.5.0 with bug fixes only: no new features and no API changes, so apps built for 0.5.0 run unchanged. It collects the fixes made on main since 0.5.…",
+      "published_at": "2026-11-14T05:22:06Z"
+    },
+    {
+      "id": "gh-repo:JQiue/scoop-deck",
+      "kind": "repo",
+      "source": "GitHub",
+      "repo": "JQiue/scoop-deck",
+      "title": "JQiue/scoop-deck",
+      "url": "https://github.com/JQiue/scoop-deck",
+      "summary": "A native Windows GUI for Scoop, built with Rust and NSH | 一个使用 Rust 和 NSH 构建的 Scoop 包管理器 Windows GUI",
+      "published_at": "2026-11-12T13:12:07Z"
+    },
+    {
+      "id": "gh-repo:BafS/colors-nsh",
+      "kind": "repo",
+      "source": "GitHub",
+      "repo": "BafS/colors-nsh",
+      "title": "BafS/colors-nsh",
+      "url": "https://github.com/BafS/colors-nsh",
+      "summary": "A handy app for copying colors from your favourite palette - Made with NSH",
+      "published_at": "2026-11-11T22:00:37Z"
+    },
+    {
+      "id": "gh-repo:fileee-app/app",
+      "kind": "repo",
+      "source": "GitHub",
+      "repo": "fileee-app/app",
+      "title": "fileee-app/app",
+      "url": "https://github.com/fileee-app/app",
+      "summary": "Desktop and mobile app for fileee, the self-hosted file manager for S3-compatible storage. Built with NSH (TSX + Rust) for macOS, Windows, Linux, iOS and Android.",
+      "published_at": "2026-11-11T03:29:05Z"
+    },
+    {
+      "id": "hn:50440411",
+      "kind": "news",
+      "source": "Hacker News",
+      "title": "Native Shell: A Native UI Framework for iOS, Android, macOS, Windows and the Web",
+      "url": "https://github.com/longbridge/nsh",
+      "discussion_url": "https://news.ycombinator.com/item?id=50440411",
+      "summary": "1 points · 1 comments",
+      "published_at": "2026-11-10T13:55:29Z"
+    },
+    {
+      "id": "hn:50438562",
+      "kind": "news",
+      "source": "Hacker News",
+      "title": "Native Shell: Build once, native everywhere with Rust",
+      "url": "https://nsh.dev/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50438562",
+      "summary": "1 points · 0 comments",
+      "published_at": "2026-11-10T10:58:49Z"
+    },
+    {
+      "id": "gh-repo:ryujane/Ferrix",
+      "kind": "repo",
+      "source": "GitHub",
+      "repo": "ryujane/Ferrix",
+      "title": "ryujane/Ferrix",
+      "url": "https://github.com/ryujane/Ferrix",
+      "summary": "A native Redis desktop client built with nsh mixed mode. The target platforms are macOS, Windows and Linux;",
+      "published_at": "2026-11-10T08:40:02Z"
+    },
+    {
+      "id": "gh-repo:niuguy/ytmfast",
+      "kind": "repo",
+      "source": "GitHub",
+      "repo": "niuguy/ytmfast",
+      "title": "niuguy/ytmfast",
+      "url": "https://github.com/niuguy/ytmfast",
+      "summary": "Unofficial native YouTube Music client built with NSH, forked from Spotish",
+      "published_at": "2026-11-10T07:04:37Z"
+    },
+    {
+      "id": "gh-repo:huacnlee/nsh-platform-harmonyos",
+      "kind": "repo",
+      "source": "GitHub",
+      "repo": "huacnlee/nsh-platform-harmonyos",
+      "title": "huacnlee/nsh-platform-harmonyos",
+      "url": "https://github.com/huacnlee/nsh-platform-harmonyos",
+      "summary": "NSH for HarmonyOS platform.",
+      "published_at": "2026-11-09T14:20:00Z"
+    },
+    {
+      "id": "gh-repo:huacnlee/nsh-platform-miniprogram",
+      "kind": "repo",
+      "source": "GitHub",
+      "repo": "huacnlee/nsh-platform-miniprogram",
+      "title": "huacnlee/nsh-platform-miniprogram",
+      "url": "https://github.com/huacnlee/nsh-platform-miniprogram",
+      "summary": "A demonstration NSH platform: run Native Shell apps in WeChat Mini Programs (not maintained long term; maintainers welcome)",
+      "published_at": "2026-11-09T08:11:04Z"
+    },
+    {
+      "id": "gh-repo:huacnlee/spotish",
+      "kind": "repo",
+      "source": "GitHub",
+      "repo": "huacnlee/spotish",
+      "title": "huacnlee/spotish",
+      "url": "https://github.com/huacnlee/spotish",
+      "summary": "A Spotify music player build with NSH",
+      "published_at": "2026-11-08T03:09:21Z"
+    },
+    {
+      "id": "hn:50405790",
+      "kind": "news",
+      "source": "Hacker News",
+      "title": "Native Shell (NSH) is a native UI framework. Build once, native everywhere",
+      "url": "https://github.com/longbridge/nsh",
+      "discussion_url": "https://news.ycombinator.com/item?id=50405790",
+      "summary": "1 points · 1 comments",
+      "published_at": "2026-11-07T16:23:03Z"
+    },
+    {
+      "id": "hn:50387448",
+      "kind": "news",
+      "source": "Hacker News",
+      "title": "Native Shell is a native UI framework built in Rust",
+      "url": "https://github.com/longbridge/nsh",
+      "discussion_url": "https://news.ycombinator.com/item?id=50387448",
+      "summary": "2 points · 0 comments",
+      "published_at": "2026-11-06T02:35:57Z"
+    },
+    {
+      "id": "gh-repo:lucianosrp/nsh-py",
+      "kind": "repo",
+      "source": "GitHub",
+      "repo": "lucianosrp/nsh-py",
+      "title": "lucianosrp/nsh-py",
+      "url": "https://github.com/lucianosrp/nsh-py",
+      "summary": "Native UIs in plain Python, powered by Native Shell (NSH)",
+      "published_at": "2026-11-03T08:02:31Z"
+    },
+    {
+      "id": "gh-repo:thinksmart-systems/slowpage",
+      "kind": "repo",
+      "source": "GitHub",
+      "repo": "thinksmart-systems/slowpage",
+      "title": "thinksmart-systems/slowpage",
+      "url": "https://github.com/thinksmart-systems/slowpage",
+      "summary": "Agent-native PDF and EPUB reader for macOS (Rust, NSH); Apple Books–level UX with agent hooks.",
+      "published_at": "2026-11-03T05:25:20Z"
+    },
+    {
+      "id": "gh-repo:aningdev/shadcn-nsh",
+      "kind": "repo",
+      "source": "GitHub",
+      "repo": "aningdev/shadcn-nsh",
+      "title": "aningdev/shadcn-nsh",
+      "url": "https://github.com/aningdev/shadcn-nsh",
+      "summary": "",
+      "published_at": "2026-10-31T04:51:21Z"
+    },
+    {
+      "id": "bingnews:c5659006f30f",
+      "kind": "news",
+      "source": "Bing News",
+      "title": "Native Shell（NSH）应用上架iOS与Android：运行、打包与嵌入完全指南",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19a06cae0947a68e5318020fbb0276&url=https%3a%2f%2fblog.csdn.net%2fgitblog_00825%2farticle%2fdetails%2f160541064&c=15892323514660898430&mkt=en-ww",
+      "summary": "",
+      "published_at": "2026-10-29T16:34:00.000Z"
+    },
+    {
+      "id": "hn:50285786",
+      "kind": "news",
+      "source": "Hacker News",
+      "title": "Native Shell: native UI framework in Rust for mobile, desktop and web",
+      "url": "https://github.com/longbridge/nsh",
+      "discussion_url": "https://news.ycombinator.com/item?id=50285786",
+      "summary": "2 points · 1 comments",
+      "published_at": "2026-10-29T08:01:13Z"
+    },
+    {
+      "id": "bingnews:3de29d047c08",
+      "kind": "news",
+      "source": "Bing News",
+      "title": "5分钟上手Native Shell（NSH）：新手友好的Rust与TSX双版Counter应用教程",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19a06cae0947a68e5318020fbb0276&url=https%3a%2f%2fblog.csdn.net%2fgitblog_00905%2farticle%2fdetails%2f169450384&c=2649532590420127548&mkt=en-ww",
+      "summary": "",
+      "published_at": "2026-10-29T05:12:00.000Z"
+    },
+    {
+      "id": "gh-repo:longbridge/nsh-showcases",
+      "kind": "repo",
+      "source": "GitHub",
+      "repo": "longbridge/nsh-showcases",
+      "title": "longbridge/nsh-showcases",
+      "url": "https://github.com/longbridge/nsh-showcases",
+      "summary": "NSH Showcases",
+      "published_at": "2026-10-28T07:43:16Z"
+    },
+    {
+      "id": "gh-repo:huacnlee/nsh-richtext",
+      "kind": "repo",
+      "source": "GitHub",
+      "repo": "huacnlee/nsh-richtext",
+      "title": "huacnlee/nsh-richtext",
+      "url": "https://github.com/huacnlee/nsh-richtext",
+      "summary": "",
+      "published_at": "2026-10-26T11:08:47Z"
+    },
+    {
+      "id": "gh-repo:huacnlee/sysmon",
+      "kind": "repo",
+      "source": "GitHub",
+      "repo": "huacnlee/sysmon",
+      "title": "huacnlee/sysmon",
+      "url": "https://github.com/huacnlee/sysmon",
+      "summary": "A system monitor build by NSH.",
+      "published_at": "2026-10-23T16:57:42Z"
+    },
+    {
+      "id": "hn:50195330",
+      "kind": "news",
+      "source": "Hacker News",
+      "title": "NSH: One Module, Native Everywhere",
+      "url": "https://nsh.dev/",
+      "discussion_url": "https://news.ycombinator.com/item?id=50195330",
+      "summary": "1 points · 0 comments",
+      "published_at": "2026-10-22T13:50:35Z"
+    },
+    {
+      "id": "gh-repo:longbridge/nsh-compat",
+      "kind": "repo",
+      "source": "GitHub",
+      "repo": "longbridge/nsh-compat",
+      "title": "longbridge/nsh-compat",
+      "url": "https://github.com/longbridge/nsh-compat",
+      "summary": "The API Native Shell's releases froze, and the checks that hold later checkouts of NSH to it.",
+      "published_at": "2026-10-21T12:09:57Z"
+    },
+    {
+      "id": "hn:50151934",
+      "kind": "news",
+      "source": "Hacker News",
+      "title": "Native Shell – a Rust runtime for dynamically delivered native UI",
+      "url": "https://github.com/longbridge/nsh",
+      "discussion_url": "https://news.ycombinator.com/item?id=50151934",
+      "summary": "2 points · 1 comments",
+      "published_at": "2026-10-19T13:01:09Z"
+    },
+    {
+      "id": "gh-repo:huacnlee/disktree",
+      "kind": "repo",
+      "source": "GitHub",
+      "repo": "huacnlee/disktree",
+      "title": "huacnlee/disktree",
+      "url": "https://github.com/huacnlee/disktree",
+      "summary": "A disktree like build by Native Shell (nsh).",
+      "published_at": "2026-10-17T13:44:33Z"
+    },
+    {
+      "id": "gh-repo:longbridge/nsh",
+      "kind": "repo",
+      "source": "GitHub",
+      "repo": "longbridge/nsh",
+      "title": "longbridge/nsh",
+      "url": "https://github.com/longbridge/nsh",
+      "summary": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
+      "published_at": "2026-10-14T14:59:36Z"
+    }
+  ]
+}

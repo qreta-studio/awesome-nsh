@@ -1,0 +1,43 @@
+{
+  "github": {
+    "releases": [
+      "longbridge/nsh",
+      "longbridge/nsh-compat",
+      "longbridge/nsh-showcases",
+      "longbridge/nsh-longbridge",
+      "longbridge/nsh-perf-bench",
+      "native-shell/nsh-icon",
+      "native-shell/nsh-system-controls",
+      "native-shell/nsh-oauth2",
+      "huacnlee/nsh-platform-harmonyos",
+      "huacnlee/nsh-platform-miniprogram",
+      "teng-lin/nsh-platform-tizen"
+    ],
+    "repo_search": [
+      {
+        "q": "topic:nsh",
+        "since": "2026-10-14",
+        "match": "(nsh|native[ _-]?shell)"
+      }
+    ],
+    "exclude": [
+      "qreta-studio/awesome-nsh"
+    ]
+  },
+  "web": {
+    "hacker_news": [
+      "\"Native Shell\"",
+      "nsh.dev"
+    ],
+    "google_news": [
+      "\"Native Shell\" (nsh OR rust)"
+    ],
+    "bing_news": [
+      "nsh.dev",
+      "Native Shell NSH"
+    ],
+    "devto_tags": [
+      "nsh"
+    ]
+  }
+}
