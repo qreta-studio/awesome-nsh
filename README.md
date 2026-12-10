@@ -48,6 +48,12 @@ NSH ships backends for iOS, Android, macOS, Windows, Linux, GPUI, the terminal a
 - [nsh-richtext](https://github.com/huacnlee/nsh-richtext) - Rich text for NSH apps.
 - [nsh-shadcn](https://github.com/caoxing9/nsh-shadcn) - shadcn/ui components for NSH, in Rust.
 - [nsh-ui-sdk](https://github.com/realmorrisliu/nsh-ui-sdk) - Composable headless UI behaviors and a semantic runtime agent bridge.
+- [shadcn-nsh](https://github.com/aningdev/shadcn-nsh) - Styled UI for NSH on `nsh/base`, with Apple, Material, WinUI, shadcn and other themes, as a TSX nshm.
+- [nsh-py](https://github.com/lucianosrp/nsh-py) - Native UIs in plain Python, powered by NSH.
+- [nsh-ghostty](https://github.com/richerfu/nsh-ghostty) - A ghostty-vt terminal emulation engine for NSH.
+- [nsh_erika](https://github.com/KOPZWMZ/nsh_erika) - A native video component for NSH bridging the erika playback core: hardware decoding, libass subtitles and danmaku.
+- [a2ui-nsh](https://github.com/yerlytech/a2ui-nsh) - An A2UI 1.0 renderer for NSH: agent-described interfaces as native controls on desktop, web and terminal.
+- [nsh-screen-guard](https://github.com/yerly-tech/nsh-screen-guard) - Keeps sensitive NSH screens out of screenshots, recordings and tapjacking (an nshm).
 
 ## Apps and showcases
 
@@ -67,12 +73,23 @@ NSH ships backends for iOS, Android, macOS, Windows, Linux, GPUI, the terminal a
 - [Ferrix](https://github.com/ryujane/Ferrix) - A native Redis desktop client, mixed mode.
 - [Calliope](https://github.com/LanceHuang245/Calliope) - A local-first Markdown knowledge base.
 - [nsh-business](https://github.com/thabetrighi/nsh-business) - Local-first business management: POS, inventory, accounting.
+- [cursor-byok-next](https://github.com/sandogeek/cursor-byok-next) - Bring your own model APIs to Grok Build (formerly Cursor): a Rust local takeover with an NSH desktop UI.
+- [NTV](https://github.com/Ackites/NTV) - An Android video-on-demand aggregator built on NSH, with plugins for media libraries, playback sources, web resolvers and themes.
+- [colors-nsh](https://github.com/BafS/colors-nsh) - Copy colors from your favourite palette.
+- [fileee](https://github.com/fileee-app/app) - The desktop and mobile app for fileee, a self-hosted file manager for S3-compatible storage.
+- [ePubViewer](https://github.com/flmn/ePubViewer) - A minimal ePub viewer.
+- [ytmfast](https://github.com/niuguy/ytmfast) - An unofficial native YouTube Music client, forked from Spotish.
+- [si](https://github.com/HenryZhang-ZHY/si) - A stock buy-point and moving-average divergence monitor (Native Shell + stock-sdk + shadcn-nsh).
+- [scoop-deck](https://github.com/JQiue/scoop-deck) - A native Windows GUI for Scoop.
+- [VeloFiles](https://github.com/shixiaozhong/VeloFiles) - A fast native Windows file explorer with tabs, dual pane, Git overlays, Quick Look and virtual archives.
+- [slowpage](https://github.com/thinksmart-systems/slowpage) - An agent-native PDF and EPUB reader for macOS (Rust, NSH).
 
 ## Tooling
 
 - [`nsh` CLI](https://nsh.dev/docs/installation) - `init`, `build`, `test`, `check`, `dev`, `run`, `package`, `publish`, `verify`, `certify`, `revoke`, `update-manifest`, `symbolicate`, `update` and `add`/`remove`/`upgrade` for nshm.
 - [icon-generator](https://github.com/SuperNSH/icon-generator) - Generates correct app icons for every NSH platform from one logo and wires them into `nsh.json`.
 - [nsh-perf-bench](https://github.com/longbridge/nsh-perf-bench) - Performance benchmarks for NSH.
+- [dsh-native](https://github.com/hu568/dsh-native) - A small coding agent for NSH apps: agent loop and 7 tools, no plugins, no dynamic loading.
 
 ## Community
 
