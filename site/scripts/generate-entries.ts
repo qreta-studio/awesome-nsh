@@ -4,6 +4,7 @@
 import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { siteUrl } from './repo-url.ts';
 
 type Item = { name: string; url: string; description?: string; type?: 'article' | 'video' };
 type Section = { id: string; title: string; order: number; items: Item[] };
@@ -150,7 +151,7 @@ function xml(text: string): string {
 }
 
 function rss(title: string, items: TrackedItem[]): string {
-  const origin = process.env.SITE_URL ?? 'https://qretadev.github.io/awesome-nsh';
+  const origin = siteUrl();
   const entries = items
     .slice(0, 50)
     .map(

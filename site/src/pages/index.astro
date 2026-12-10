@@ -1,5 +1,9 @@
 ---
 import '../styles/global.css';
+import { repoSlug, repoUrl } from '../../scripts/repo-url.ts';
+
+const repo = repoSlug();
+const repoLink = repoUrl();
 
 const base = import.meta.env.BASE_URL.endsWith('/')
   ? import.meta.env.BASE_URL
@@ -27,7 +31,7 @@ const base = import.meta.env.BASE_URL.endsWith('/')
         autocomplete="off"
         spellcheck="false"
       />
-      <a class="topbar-link" href="https://github.com/qretadev/awesome-nsh">GitHub</a>
+      <a class="topbar-link" href={repoLink}>GitHub</a>
     </header>
     <div class="hero">
       <h1>Native Shell resources</h1>
@@ -41,7 +45,7 @@ const base = import.meta.env.BASE_URL.endsWith('/')
     <noscript><p>JavaScript is required to browse this list.</p></noscript>
     <footer>
       <p>
-        Source: <a href="https://github.com/qretadev/awesome-nsh">qretadev/awesome-nsh</a>.
+        Source: <a href={repoLink}>{repo}</a>.
         Native Shell lives at <a href="https://nsh.dev">nsh.dev</a>.
       </p>
     </footer>
