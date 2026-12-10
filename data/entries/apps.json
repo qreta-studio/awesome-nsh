@@ -1,7 +1,7 @@
 {
   "id": "apps",
   "title": "Apps and showcases",
-  "order": 5,
+  "order": 6,
   "items": [
     {
       "name": "nsh-showcases",

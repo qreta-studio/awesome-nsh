@@ -1,7 +1,7 @@
 {
   "id": "platforms",
   "title": "Platforms and integrations",
-  "order": 3,
+  "order": 4,
   "items": [
     {
       "name": "nsh-platform-harmonyos",

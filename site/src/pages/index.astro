@@ -1,13 +1,5 @@
 ---
-import { loadEntries } from '../lib/entries';
 import '../styles/global.css';
-
-// Dynamic on purpose: the JSON under data/entries is read on every request,
-// so editing a file updates the site without a rebuild.
-export const prerender = false;
-
-const sections = await loadEntries();
-const total = sections.reduce((count, section) => count + section.items.length, 0);
 ---
 <!doctype html>
 <html lang="en">
@@ -21,35 +13,65 @@ const total = sections.reduce((count, section) => count + section.items.length, 
     <header>
       <p class="eyebrow">awesome-nsh</p>
       <h1>Native Shell resources</h1>
-      <p class="lede">
-        {total} entries across {sections.length} sections, read from <code>data/entries/*.json</code> at request time.
-      </p>
-      <nav>
-        {sections.map((section) => <a href={`#${section.id}`}>{section.title}</a>)}
-      </nav>
+      <p class="lede" id="lede">Loading entries…</p>
+      <nav id="nav"></nav>
     </header>
-    <main>
-      {
-        sections.map((section) => (
-          <section id={section.id}>
-            <h2>{section.title}</h2>
-            <ul>
-              {section.items.map((item) => (
-                <li>
-                  <a href={item.url}>{item.name}</a>
-                  {item.description && <span class="description"> - {item.description}</span>}
-                </li>
-              ))}
-            </ul>
-          </section>
-        ))
-      }
-    </main>
+    <main id="sections"></main>
     <footer>
       <p>
-        The same data as JSON: <a href={`${import.meta.env.BASE_URL}api/entries.json`}>api/entries.json</a>.
+        Source: <a href="https://github.com/qreta-studio/awesome-nsh">qreta-studio/awesome-nsh</a>.
         Native Shell lives at <a href="https://nsh.dev">nsh.dev</a>.
       </p>
     </footer>
+    <noscript><p>This page renders the list from JSON, so JavaScript is required.</p></noscript>
+    <script>
+      // The page is a static shell: it fetches the entries at runtime so a
+      // data change (entries.json) never needs the app itself to change.
+      async function render() {
+        const response = await fetch(`${import.meta.env.BASE_URL}entries.json`);
+        if (!response.ok) throw new Error(`entries.json: HTTP ${response.status}`);
+        const sections = await response.json();
+        const total = sections.reduce((count, section) => count + section.items.length, 0);
+        document.getElementById('lede').textContent =
+          `${total} entries across ${sections.length} sections, fetched from entries.json at runtime.`;
+
+        const nav = document.getElementById('nav');
+        const main = document.getElementById('sections');
+        for (const section of sections) {
+          const link = document.createElement('a');
+          link.href = `#${section.id}`;
+          link.textContent = section.title;
+          nav.append(link);
+
+          const element = document.createElement('section');
+          element.id = section.id;
+          const heading = document.createElement('h2');
+          heading.textContent = section.title;
+          element.append(heading);
+
+          const list = document.createElement('ul');
+          for (const item of section.items) {
+            const entry = document.createElement('li');
+            const anchor = document.createElement('a');
+            anchor.href = item.url;
+            anchor.textContent = item.name;
+            entry.append(anchor);
+            if (item.description) {
+              const description = document.createElement('span');
+              description.className = 'description';
+              description.textContent = ` - ${item.description}`;
+              entry.append(description);
+            }
+            list.append(entry);
+          }
+          element.append(list);
+          main.append(element);
+        }
+      }
+
+      render().catch((error) => {
+        document.getElementById('lede').textContent = `Could not load the list: ${error.message}`;
+      });
+    </script>
   </body>
 </html>

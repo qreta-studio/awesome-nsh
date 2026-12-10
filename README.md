@@ -9,7 +9,8 @@ The list is data, not prose: one JSON file per section under [`data/entries`](da
 | Section | File | Entries |
 | --- | --- | --- |
 | Official | [`official.json`](data/entries/official.json) | 6 |
-| Documentation and learning | [`learning.json`](data/entries/learning.json) | 5 |
+| Documentation and learning | [`learning.json`](data/entries/learning.json) | 6 |
+| Foundations | [`foundations.json`](data/entries/foundations.json) | 4 |
 | Platforms and integrations | [`platforms.json`](data/entries/platforms.json) | 3 |
 | Components and libraries | [`components.json`](data/entries/components.json) | 14 |
 | Apps and showcases | [`apps.json`](data/entries/apps.json) | 26 |

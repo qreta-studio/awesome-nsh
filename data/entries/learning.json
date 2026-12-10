@@ -27,6 +27,11 @@
       "name": "nsh-compat",
       "url": "https://github.com/longbridge/nsh-compat",
       "description": "The frozen API of released NSH versions and the checks that hold later checkouts to it."
+    },
+    {
+      "name": "Gallery",
+      "url": "https://github.com/longbridge/nsh/tree/main/examples/gallery",
+      "description": "A tour of what NSH supports: lists, navigation, forms, controls, gestures, animation, images, styles, text, web view, video and fetch."
     }
   ]
 }

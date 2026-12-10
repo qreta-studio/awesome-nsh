@@ -1,7 +1,7 @@
 {
   "id": "tooling",
   "title": "Tooling",
-  "order": 6,
+  "order": 7,
   "items": [
     {
       "name": "`nsh` CLI",

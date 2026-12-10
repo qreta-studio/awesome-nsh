@@ -1,7 +1,7 @@
 {
   "id": "components",
   "title": "Components and libraries",
-  "order": 4,
+  "order": 5,
   "items": [
     {
       "name": "nsh-longbridge",
