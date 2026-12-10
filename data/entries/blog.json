@@ -1,0 +1,34 @@
+{
+  "id": "blog",
+  "title": "Blog and videos",
+  "order": 3,
+  "items": [
+    {
+      "name": "Native Shell (nsh) vs Flutter: my piano app's player rewritten in Rust and timed on 5 devices",
+      "url": "https://dev.to/guillaume_fortin/native-shell-nsh-vs-flutter-my-piano-apps-player-rewritten-in-rust-and-timed-on-5-devices-a34",
+      "description": "A developer rewrites a Flutter piano app's player in Rust with NSH and measures it on five devices (dev.to)."
+    },
+    {
+      "name": "Native Shell（NSH）应用上架 iOS 与 Android：运行、打包与嵌入完全指南",
+      "url": "https://blog.csdn.net/gitblog_00825/article/details/160541064",
+      "description": "A guide to running, packaging and embedding NSH apps on iOS and Android (CSDN)."
+    },
+    {
+      "name": "5 分钟上手 Native Shell（NSH）：新手友好的 Rust 与 TSX 双版 Counter 应用教程",
+      "url": "https://blog.csdn.net/gitblog_00905/article/details/169450384",
+      "description": "A beginner-friendly five-minute tutorial building a counter app in both Rust and TSX (CSDN)."
+    },
+    {
+      "name": "Native Shell GitHub Overview: Rust UI Across Desktop, Mobile, Web, and Terminal",
+      "url": "https://www.youtube.com/watch?v=Pmf2-OcaKrA",
+      "description": "A tour of the repository and its platform backends (YouTube, Alex Hitt).",
+      "type": "video"
+    },
+    {
+      "name": "Native Shell (NSH): Architecture, Performance & Reactivity",
+      "url": "https://www.youtube.com/watch?v=o0L15bEJvn4",
+      "description": "How NSH is structured and how its reactive engine performs (YouTube, Pastel Sketchbook).",
+      "type": "video"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>NSH news</title>
+    <link>https://qreta-studio.github.io/awesome-nsh</link>
+    <description>Native Shell (NSH) developments</description>
+    <language>en</language>
+    <item>
+      <title>Native Shell (nsh) vs Flutter: my piano app's player rewritten in Rust and timed on 5 devices</title>
+      <link>https://dev.to/guillaume_fortin/native-shell-nsh-vs-flutter-my-piano-apps-player-rewritten-in-rust-and-timed-on-5-devices-a34</link>
+      <guid isPermaLink="true">https://dev.to/guillaume_fortin/native-shell-nsh-vs-flutter-my-piano-apps-player-rewritten-in-rust-and-timed-on-5-devices-a34</guid>
+      <pubDate>Sun, 06 Dec 2026 20:56:01 GMT</pubDate>
+      <description>dev.to</description>
+    </item>
+    <item>
+      <title>Native Shell</title>
+      <link>https://nsh.dev/</link>
+      <guid isPermaLink="true">https://nsh.dev/</guid>
+      <pubDate>Sat, 28 Nov 2026 20:34:00 GMT</pubDate>
+      <description>Hacker News</description>
+    </item>
+    <item>
+      <title>Native Shell: Build once, native UI everywhere</title>
+      <link>https://nsh.dev/versions/main/</link>
+      <guid isPermaLink="true">https://nsh.dev/versions/main/</guid>
+      <pubDate>Mon, 23 Nov 2026 10:57:08 GMT</pubDate>
+      <description>Hacker News</description>
+    </item>
+    <item>
+      <title>Native Shell: A Native UI Framework for iOS, Android, macOS, Windows and the Web</title>
+      <link>https://github.com/longbridge/nsh</link>
+      <guid isPermaLink="true">https://github.com/longbridge/nsh</guid>
+      <pubDate>Tue, 10 Nov 2026 13:55:29 GMT</pubDate>
+      <description>Hacker News</description>
+    </item>
+    <item>
+      <title>Native Shell（NSH）应用上架iOS与Android：运行、打包与嵌入完全指南</title>
+      <link>http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b19a06cae0947a68e5318020fbb0276&amp;url=https%3a%2f%2fblog.csdn.net%2fgitblog_00825%2farticle%2fdetails%2f160541064&amp;c=15892323514660898430&amp;mkt=en-ww</link>
+      <guid isPermaLink="true">http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b19a06cae0947a68e5318020fbb0276&amp;url=https%3a%2f%2fblog.csdn.net%2fgitblog_00825%2farticle%2fdetails%2f160541064&amp;c=15892323514660898430&amp;mkt=en-ww</guid>
+      <pubDate>Thu, 29 Oct 2026 16:34:00 GMT</pubDate>
+      <description>Bing News</description>
+    </item>
+    <item>
+      <title>5分钟上手Native Shell（NSH）：新手友好的Rust与TSX双版Counter应用教程</title>
+      <link>http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b19a06cae0947a68e5318020fbb0276&amp;url=https%3a%2f%2fblog.csdn.net%2fgitblog_00905%2farticle%2fdetails%2f169450384&amp;c=2649532590420127548&amp;mkt=en-ww</link>
+      <guid isPermaLink="true">http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b19a06cae0947a68e5318020fbb0276&amp;url=https%3a%2f%2fblog.csdn.net%2fgitblog_00905%2farticle%2fdetails%2f169450384&amp;c=2649532590420127548&amp;mkt=en-ww</guid>
+      <pubDate>Thu, 29 Oct 2026 05:12:00 GMT</pubDate>
+      <description>Bing News</description>
+    </item>
+  </channel>
+</rss>

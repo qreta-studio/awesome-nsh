@@ -1,0 +1,22 @@
+{
+  "id": "tooling",
+  "title": "Tooling",
+  "order": 8,
+  "items": [
+    {
+      "name": "icon-generator",
+      "url": "https://github.com/SuperNSH/icon-generator",
+      "description": "Generates correct app icons for every NSH platform from one logo and wires them into `nsh.json`."
+    },
+    {
+      "name": "nsh-perf-bench",
+      "url": "https://github.com/longbridge/nsh-perf-bench",
+      "description": "Performance benchmarks for NSH."
+    },
+    {
+      "name": "dsh-native",
+      "url": "https://github.com/hu568/dsh-native",
+      "description": "A small coding agent for NSH apps: agent loop and 7 tools, no plugins, no dynamic loading."
+    }
+  ]
+}

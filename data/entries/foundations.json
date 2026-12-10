@@ -1,0 +1,27 @@
+{
+  "id": "foundations",
+  "title": "Foundations",
+  "order": 4,
+  "items": [
+    {
+      "name": "GPUI",
+      "url": "https://gpui.rs",
+      "description": "Zed's UI framework; NSH's typed units and geometry, SharedString, typed styles and much of its API vocabulary come from it."
+    },
+    {
+      "name": "GPUI Kit",
+      "url": "https://gpui-kit.com",
+      "description": "Unstyled base components that nsh/base follows in names and scope, plus the Coding and Design Guides."
+    },
+    {
+      "name": "shadcn/ui",
+      "url": "https://ui.shadcn.com",
+      "description": "The design tokens of NSH's theme, its default theme and the cssVars theme files apps write or export from shadcn's themes and tweakcn."
+    },
+    {
+      "name": "Solid",
+      "url": "https://solidjs.com",
+      "description": "The reactive graph NSH runs on: signals, memos, effects, owners and context, in both Rust and TSX."
+    }
+  ]
+}

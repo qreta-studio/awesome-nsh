@@ -1,0 +1,137 @@
+{
+  "id": "apps",
+  "title": "Apps and showcases",
+  "order": 7,
+  "items": [
+    {
+      "name": "nsh-showcases",
+      "url": "https://github.com/longbridge/nsh-showcases",
+      "description": "Showcase apps."
+    },
+    {
+      "name": "spotish",
+      "url": "https://github.com/huacnlee/spotish",
+      "description": "A Spotify music player."
+    },
+    {
+      "name": "nsh-music",
+      "url": "https://github.com/richerfu/nsh-music",
+      "description": "Cross-platform music player with JS plugins and native media controls."
+    },
+    {
+      "name": "disktree",
+      "url": "https://github.com/huacnlee/disktree",
+      "description": "A disk usage tree view."
+    },
+    {
+      "name": "sysmon",
+      "url": "https://github.com/huacnlee/sysmon",
+      "description": "A system monitor."
+    },
+    {
+      "name": "brewman",
+      "url": "https://github.com/huacnlee/brewman",
+      "description": "A native macOS Homebrew package manager."
+    },
+    {
+      "name": "omasend",
+      "url": "https://github.com/huacnlee/omasend",
+      "description": "An Omarchy-native LocalSend client."
+    },
+    {
+      "name": "mahjong",
+      "url": "https://github.com/huacnlee/mahjong",
+      "description": "Sichuan mahjong (血战到底), written with NSH."
+    },
+    {
+      "name": "kitty-pro",
+      "url": "https://github.com/fagao-ai/kitty-pro",
+      "description": "Cross-platform proxy client with a statically linked sing-box core."
+    },
+    {
+      "name": "apaste",
+      "url": "https://github.com/carloscage2026/apaste",
+      "description": "Cross-platform Paste-style clipboard manager in TSX + Rust."
+    },
+    {
+      "name": "weibo-nsh",
+      "url": "https://github.com/jcdiv47/weibo-nsh",
+      "description": "A native Weibo client."
+    },
+    {
+      "name": "mira",
+      "url": "https://github.com/chaxus/mira",
+      "description": "Cross-platform screenshot and screen recording."
+    },
+    {
+      "name": "adshield",
+      "url": "https://github.com/xxww0098/adshield",
+      "description": "On-device ad and tracker blocker, pure Rust + NSH."
+    },
+    {
+      "name": "Ferrix",
+      "url": "https://github.com/ryujane/Ferrix",
+      "description": "A native Redis desktop client, mixed mode."
+    },
+    {
+      "name": "Calliope",
+      "url": "https://github.com/LanceHuang245/Calliope",
+      "description": "A local-first Markdown knowledge base."
+    },
+    {
+      "name": "nsh-business",
+      "url": "https://github.com/thabetrighi/nsh-business",
+      "description": "Local-first business management: POS, inventory, accounting."
+    },
+    {
+      "name": "cursor-byok-next",
+      "url": "https://github.com/sandogeek/cursor-byok-next",
+      "description": "Bring your own model APIs to Grok Build (formerly Cursor): a Rust local takeover with an NSH desktop UI."
+    },
+    {
+      "name": "NTV",
+      "url": "https://github.com/Ackites/NTV",
+      "description": "An Android video-on-demand aggregator built on NSH, with plugins for media libraries, playback sources, web resolvers and themes."
+    },
+    {
+      "name": "colors-nsh",
+      "url": "https://github.com/BafS/colors-nsh",
+      "description": "Copy colors from your favourite palette."
+    },
+    {
+      "name": "fileee",
+      "url": "https://github.com/fileee-app/app",
+      "description": "The desktop and mobile app for fileee, a self-hosted file manager for S3-compatible storage."
+    },
+    {
+      "name": "ePubViewer",
+      "url": "https://github.com/flmn/ePubViewer",
+      "description": "A minimal ePub viewer."
+    },
+    {
+      "name": "ytmfast",
+      "url": "https://github.com/niuguy/ytmfast",
+      "description": "An unofficial native YouTube Music client, forked from Spotish."
+    },
+    {
+      "name": "si",
+      "url": "https://github.com/HenryZhang-ZHY/si",
+      "description": "A stock buy-point and moving-average divergence monitor (Native Shell + stock-sdk + shadcn-nsh)."
+    },
+    {
+      "name": "scoop-deck",
+      "url": "https://github.com/JQiue/scoop-deck",
+      "description": "A native Windows GUI for Scoop."
+    },
+    {
+      "name": "VeloFiles",
+      "url": "https://github.com/shixiaozhong/VeloFiles",
+      "description": "A fast native Windows file explorer with tabs, dual pane, Git overlays, Quick Look and virtual archives."
+    },
+    {
+      "name": "slowpage",
+      "url": "https://github.com/thinksmart-systems/slowpage",
+      "description": "An agent-native PDF and EPUB reader for macOS (Rust, NSH)."
+    }
+  ]
+}

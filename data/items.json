@@ -1,6 +1,46 @@
 {
   "items": [
     {
+      "id": "gh-release:native-shell/nsh-system-controls:v0.3.0:2026-12-10",
+      "kind": "release",
+      "source": "GitHub",
+      "repo": "native-shell/nsh-system-controls",
+      "title": "v0.3.0",
+      "url": "https://github.com/native-shell/nsh-system-controls/releases/tag/v0.3.0",
+      "summary": "Requires NSH 0.9. On NSH 0.8, stay on nsh-system-controls 0.2.",
+      "published_at": "2026-12-10T06:23:30Z"
+    },
+    {
+      "id": "gh-release:native-shell/nsh-oauth2:v0.3.0:2026-12-10",
+      "kind": "release",
+      "source": "GitHub",
+      "repo": "native-shell/nsh-oauth2",
+      "title": "v0.3.0",
+      "url": "https://github.com/native-shell/nsh-oauth2/releases/tag/v0.3.0",
+      "summary": "Requires NSH 0.9. On NSH 0.8, stay on nsh-oauth2 0.2.",
+      "published_at": "2026-12-10T06:23:26Z"
+    },
+    {
+      "id": "gh-repo:ShintoKosei/nsh-miuix",
+      "kind": "repo",
+      "source": "GitHub",
+      "repo": "ShintoKosei/nsh-miuix",
+      "title": "ShintoKosei/nsh-miuix",
+      "url": "https://github.com/ShintoKosei/nsh-miuix",
+      "summary": "Miuix-inspired UI component library for Native Shell, bringing the MIUI/HyperOS design language to cross-platform native applications.",
+      "published_at": "2026-12-10T04:09:31Z"
+    },
+    {
+      "id": "gh-release:longbridge/nsh:nightly:2026-12-10",
+      "kind": "release",
+      "source": "GitHub",
+      "repo": "longbridge/nsh",
+      "title": "nsh nightly 2026-12-10 (79cdf20)",
+      "url": "https://github.com/longbridge/nsh/releases/tag/nightly",
+      "summary": "The latest main, built 2026-12-10 from 79cdf20. It is rebuilt every night that main changes.",
+      "published_at": "2026-12-10T04:07:04Z"
+    },
+    {
       "id": "gh-release:longbridge/nsh:nightly:2026-12-09",
       "kind": "release",
       "source": "GitHub",

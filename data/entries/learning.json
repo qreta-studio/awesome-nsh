@@ -1,0 +1,37 @@
+{
+  "id": "learning",
+  "title": "Documentation and learning",
+  "order": 2,
+  "items": [
+    {
+      "name": "Examples",
+      "url": "https://github.com/longbridge/nsh/tree/main/examples",
+      "description": "Gallery, counter, tasks, Rust exports, hopper, desktop, embed-ios/android, tasks-rs, gallery-rs and bench."
+    },
+    {
+      "name": "Skills for AI coding agents",
+      "url": "https://github.com/longbridge/nsh/tree/main/skills",
+      "description": "The `nsh` and `nsh-design-guides` skills, installable with `npx skills add longbridge/nsh`."
+    },
+    {
+      "name": "nshm",
+      "url": "https://nsh.dev/docs/nshm",
+      "description": "Packages of components, modules and classes shared between TSX and Rust."
+    },
+    {
+      "name": "Building with Rust",
+      "url": "https://nsh.dev/docs/rust",
+      "description": "Writing a whole app in Rust, with no JavaScript VM."
+    },
+    {
+      "name": "nsh-compat",
+      "url": "https://github.com/longbridge/nsh-compat",
+      "description": "The frozen API of released NSH versions and the checks that hold later checkouts to it."
+    },
+    {
+      "name": "Gallery",
+      "url": "https://github.com/longbridge/nsh/tree/main/examples/gallery",
+      "description": "A tour of what NSH supports: lists, navigation, forms, controls, gestures, animation, images, styles, text, web view, video and fetch."
+    }
+  ]
+}

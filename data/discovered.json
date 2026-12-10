@@ -1,0 +1,410 @@
+{
+  "repos": [
+    {
+      "repo": "0xfe-project/eta",
+      "url": "https://github.com/0xfe-project/eta",
+      "evidence": "nsh.json",
+      "discovered_at": "2026-12-10",
+      "description": "Eta is a self-contained 0-vendor multi-agent all-in-one endomorphic agent loop/runtime/harness/app."
+    },
+    {
+      "repo": "ahonn/GRKit",
+      "url": "https://github.com/ahonn/GRKit",
+      "evidence": "Cargo.toml (nsh-core)",
+      "discovered_at": "2026-12-10",
+      "description": "Film looks, XPan crops, and date Imprint for RICOH GR III, GR IIIx, and GR IV. Runs from the SD card, no firmware flashing."
+    },
+    {
+      "repo": "AimesSoft/Bern",
+      "url": "https://github.com/AimesSoft/Bern",
+      "evidence": "nsh.json",
+      "discovered_at": "2026-12-10",
+      "description": "A cross-platform native UI framework for Rust — no WebView, no lock-in. Compiles into SwiftUI, WinUI 3, GTK 4, Compose, GPUI & Web across desktop, mobile, watch and TV, with ejectable FFI-wired native projects and AI CLI/Skills."
+    },
+    {
+      "repo": "aimpact-inc/repo-harness",
+      "url": "https://github.com/aimpact-inc/repo-harness",
+      "evidence": "Cargo.toml (nsh-core)",
+      "discovered_at": "2026-12-10",
+      "description": "Bridge between cloud-first agent development and your local machine: drive Claude, Codex, Antigravity and Pi from GitHub issues, run them in sandboxed local seats, review the PR."
+    },
+    {
+      "repo": "apache/maka",
+      "url": "https://github.com/apache/maka",
+      "evidence": "Cargo.toml (nsh-core)",
+      "discovered_at": "2026-12-10",
+      "description": "Apache Maka (Incubating) is a high-performance agent workspace that keeps a complete record of everything it did."
+    },
+    {
+      "repo": "areal-project/AReaL-Harness",
+      "url": "https://github.com/areal-project/AReaL-Harness",
+      "evidence": "nsh.json",
+      "discovered_at": "2026-12-10",
+      "description": ""
+    },
+    {
+      "repo": "Blackman99/deskfolk",
+      "url": "https://github.com/Blackman99/deskfolk",
+      "evidence": "Cargo.toml (nsh-core) + nsh.json",
+      "discovered_at": "2026-12-10",
+      "description": "Open source alternative for Grok Bot/Muse/Dots + Codex/Claude/Antigravity GUI. Preserve better UI/UX and higher performance"
+    },
+    {
+      "repo": "ca-x/snout",
+      "url": "https://github.com/ca-x/snout",
+      "evidence": "Cargo.toml (nsh-core)",
+      "discovered_at": "2026-12-10",
+      "description": "Rime 输入法初始化与更新工具 - 支持万象/雾凇/白霜/薄荷方案"
+    },
+    {
+      "repo": "CakeAL/nook",
+      "url": "https://github.com/CakeAL/nook",
+      "evidence": "nsh.json",
+      "discovered_at": "2026-12-10",
+      "description": "Nook is an app built with nsh that could discover some macOS hidden settings."
+    },
+    {
+      "repo": "casonadams/rho",
+      "url": "https://github.com/casonadams/rho",
+      "evidence": "nsh.json",
+      "discovered_at": "2026-12-10",
+      "description": "rho is a local AI private and secure coding-agent written in Rust"
+    },
+    {
+      "repo": "ChisaAlter/ChisaBot",
+      "url": "https://github.com/ChisaAlter/ChisaBot",
+      "evidence": "nsh.json",
+      "discovered_at": "2026-12-10",
+      "description": "ChisaBot：中文自托管 BOT 平台，支持可配置模型与 Magpie 集成"
+    },
+    {
+      "repo": "Christopher2K/proton-drive-sync-linux",
+      "url": "https://github.com/Christopher2K/proton-drive-sync-linux",
+      "evidence": "nsh.json",
+      "discovered_at": "2026-12-10",
+      "description": "Linux unofficial client for Proton Drive"
+    },
+    {
+      "repo": "DartNative/dartnative",
+      "url": "https://github.com/DartNative/dartnative",
+      "evidence": "Cargo.toml (nsh-core) + nsh.json",
+      "discovered_at": "2026-12-10",
+      "description": "DartNative is the cross-platform framework that lets you build real native apps using the Dart language: iOS and Android apps with the platform's own UI. Liquid Glass on iOS 26 and Material 3 on Android, with full custom UI support, from one codebase."
+    },
+    {
+      "repo": "davo20019/aidaemon",
+      "url": "https://github.com/davo20019/aidaemon",
+      "evidence": "nsh.json",
+      "discovered_at": "2026-12-10",
+      "description": "Your computer from anywhere: an assistant, a team of coding agents (Claude Code, Codex, Gemini CLI and more, with or without AIdaemon's own model) and your terminals, on your phone, browser, desktop or Kindle, or in Telegram, Slack and Discord. No tunnel: pair with a QR code. Asks before it sends, posts, deletes or spends. One Rust binary."
+    },
+    {
+      "repo": "dsh0416/kg-capture",
+      "url": "https://github.com/dsh0416/kg-capture",
+      "evidence": "Cargo.toml (nsh-core)",
+      "discovered_at": "2026-12-10",
+      "description": "capture the Lyrics screen of WeSing"
+    },
+    {
+      "repo": "egoist/mygo",
+      "url": "https://github.com/egoist/mygo",
+      "evidence": "Cargo.toml (nsh-core)",
+      "discovered_at": "2026-12-10",
+      "description": "Develop desktop apps with native UI or web frontend in Go"
+    },
+    {
+      "repo": "feigeCode/navop",
+      "url": "https://github.com/feigeCode/navop",
+      "evidence": "Cargo.toml (nsh-core)",
+      "discovered_at": "2026-12-10",
+      "description": "Native desktop workspace for databases, servers, and AI — built with Rust and GPUI. No WebView, no Electron. MySQL, PostgreSQL, Redis, MongoDB, SSH/SFTP, terminals, remote desktop, and AI agents in one window. Focused Navop Shell and Navop Data editions available."
+    },
+    {
+      "repo": "FishCodeTech/muteki",
+      "url": "https://github.com/FishCodeTech/muteki",
+      "evidence": "Cargo.toml (nsh-core)",
+      "discovered_at": "2026-12-10",
+      "description": "Project Muteki (無敵): Open-source AI-powered offensive security harness for automated penetration testing."
+    },
+    {
+      "repo": "fluffypony/nsh",
+      "url": "https://github.com/fluffypony/nsh",
+      "evidence": "Cargo.toml (nsh-core)",
+      "discovered_at": "2026-12-10",
+      "description": "your terminal, but it talks back"
+    },
+    {
+      "repo": "getong/rust_example",
+      "url": "https://github.com/getong/rust_example",
+      "evidence": "nsh.json",
+      "discovered_at": "2026-12-10",
+      "description": ""
+    },
+    {
+      "repo": "google-research/url-nlp",
+      "url": "https://github.com/google-research/url-nlp",
+      "evidence": "nsh.json",
+      "discovered_at": "2026-12-10",
+      "description": ""
+    },
+    {
+      "repo": "hsingjui/pilo",
+      "url": "https://github.com/hsingjui/pilo",
+      "evidence": "Cargo.toml (nsh-core)",
+      "discovered_at": "2026-12-10",
+      "description": "A simple, lightweight desktop client that preserves the native Pi experience."
+    },
+    {
+      "repo": "huacnlee/noop",
+      "url": "https://github.com/huacnlee/noop",
+      "evidence": "nsh.json",
+      "discovered_at": "2026-12-10",
+      "description": "Your own AI team, so your day can be a no-op."
+    },
+    {
+      "repo": "huacnlee/nsmetry",
+      "url": "https://github.com/huacnlee/nsmetry",
+      "evidence": "nsh.json",
+      "discovered_at": "2026-12-10",
+      "description": "Lightweight, privacy-friendly web analytics built for the Cloudflare edge."
+    },
+    {
+      "repo": "huacnlee/nsvim",
+      "url": "https://github.com/huacnlee/nsvim",
+      "evidence": "nsh.json",
+      "discovered_at": "2026-12-10",
+      "description": "nsvim: a modal code editor with Vim or normal mode."
+    },
+    {
+      "repo": "huacnlee/omamail",
+      "url": "https://github.com/huacnlee/omamail",
+      "evidence": "Cargo.toml (nsh-core) + nsh.json",
+      "discovered_at": "2026-12-10",
+      "description": "Omarchy mail plugin with Gmail, HEY and IMAP supports."
+    },
+    {
+      "repo": "huacnlee/pobt",
+      "url": "https://github.com/huacnlee/pobt",
+      "evidence": "nsh.json",
+      "discovered_at": "2026-12-10",
+      "description": "Path of Building (Path of Exile 1 and 2) with a translated interface"
+    },
+    {
+      "repo": "iFence/steward",
+      "url": "https://github.com/iFence/steward",
+      "evidence": "Cargo.toml (nsh-core)",
+      "discovered_at": "2026-12-10",
+      "description": "Steward is a small, polished launcher and plugin platform for Windows, built with Rust, GPUI, and gpui-component."
+    },
+    {
+      "repo": "is-a-dev/register",
+      "url": "https://github.com/is-a-dev/register",
+      "evidence": "nsh.json",
+      "discovered_at": "2026-12-10",
+      "description": "Grab your own sweet-looking '.is-a.dev' subdomain."
+    },
+    {
+      "repo": "it00021hot/hongguo-desktop",
+      "url": "https://github.com/it00021hot/hongguo-desktop",
+      "evidence": "Cargo.toml (nsh-core) + nsh.json",
+      "discovered_at": "2026-12-10",
+      "description": ""
+    },
+    {
+      "repo": "JetSquirrel/nsh-graph",
+      "url": "https://github.com/JetSquirrel/nsh-graph",
+      "evidence": "Cargo.toml (nsh-core) + nsh.json",
+      "discovered_at": "2026-12-10",
+      "description": "An interactive network graph view for Native Shell (NSH)."
+    },
+    {
+      "repo": "JetSquirrel/nsh-o11y",
+      "url": "https://github.com/JetSquirrel/nsh-o11y",
+      "evidence": "Cargo.toml (nsh-core) + nsh.json",
+      "discovered_at": "2026-12-10",
+      "description": ""
+    },
+    {
+      "repo": "jjyr/canban",
+      "url": "https://github.com/jjyr/canban",
+      "evidence": "Cargo.toml (nsh-core)",
+      "discovered_at": "2026-12-10",
+      "description": "Organize with Kanban. Work with native agent CLIs. A lightweight Rust + libghostty app for Claude Code, Codex & more."
+    },
+    {
+      "repo": "JunWeiUp/Clipy",
+      "url": "https://github.com/JunWeiUp/Clipy",
+      "evidence": "nsh.json",
+      "discovered_at": "2026-12-10",
+      "description": "Open-source Mac, Android & Windows workspace: local-first encrypted clipboard sync, LAN file transfer, Android notifications on Mac, screenshots & OCR. 开源跨端剪贴板同步、文件互传、通知镜像与截图 OCR。"
+    },
+    {
+      "repo": "libnativeapi/nativeapi",
+      "url": "https://github.com/libnativeapi/nativeapi",
+      "evidence": "Cargo.toml (nsh-core)",
+      "discovered_at": "2026-12-10",
+      "description": "Unified access to native system APIs (windows, tray icons, menus, displays, dialogs, …) for Dart/Flutter, Rust, C#, JS/TS and Python, built on one C++ core."
+    },
+    {
+      "repo": "lihaoze123/xcpc-workstation",
+      "url": "https://github.com/lihaoze123/xcpc-workstation",
+      "evidence": "Cargo.toml (nsh-core) + nsh.json",
+      "discovered_at": "2026-12-10",
+      "description": "Local-first XCPC Workstation"
+    },
+    {
+      "repo": "LingCore/Orbsi",
+      "url": "https://github.com/LingCore/Orbsi",
+      "evidence": "nsh.json",
+      "discovered_at": "2026-12-10",
+      "description": "Lightweight Windows pure-TUN desktop proxy client built with Rust, iced, and Mihomo."
+    },
+    {
+      "repo": "lostb1t/remux-client",
+      "url": "https://github.com/lostb1t/remux-client",
+      "evidence": "nsh.json",
+      "discovered_at": "2026-12-10",
+      "description": "Builds of the Remux client for Android, macOS, Windows and Linux"
+    },
+    {
+      "repo": "nix-community/flake-nimble",
+      "url": "https://github.com/nix-community/flake-nimble",
+      "evidence": "nsh.json",
+      "discovered_at": "2026-12-10",
+      "description": "Nimble packages Nix flake [maintainer=?]"
+    },
+    {
+      "repo": "nsgo-dev/nsgo",
+      "url": "https://github.com/nsgo-dev/nsgo",
+      "evidence": "Cargo.toml (nsh-core)",
+      "discovered_at": "2026-12-10",
+      "description": "A cross-platform native UI engine with a Go backend: write apps in Go with signals, memos and flexbox layout, and each platform draws with its own native views — iOS and its App Clips, tvOS, watchOS, macOS, Windows, Android, Linux and the web, and experimentally HarmonyOS, WeChat, QQ, Alipay and Douyin mini programs and WeChat and Douyin mini games"
+    },
+    {
+      "repo": "nstudio/native-shell-with-ns",
+      "url": "https://github.com/nstudio/native-shell-with-ns",
+      "evidence": "nsh.json",
+      "discovered_at": "2026-12-10",
+      "description": "Native Shell, nsh, with NativeScript"
+    },
+    {
+      "repo": "on-nix/pkgs",
+      "url": "https://github.com/on-nix/pkgs",
+      "evidence": "nsh.json",
+      "discovered_at": "2026-12-10",
+      "description": "Curated information about every package on Nix!"
+    },
+    {
+      "repo": "pansy-ai/pansy",
+      "url": "https://github.com/pansy-ai/pansy",
+      "evidence": "Cargo.toml (nsh-core)",
+      "discovered_at": "2026-12-10",
+      "description": "A local gateway that lets every coding agent use every provider's models, with a desktop window"
+    },
+    {
+      "repo": "quailyquaily/mistermorph",
+      "url": "https://github.com/quailyquaily/mistermorph",
+      "evidence": "Cargo.toml (nsh-core) + nsh.json",
+      "discovered_at": "2026-12-10",
+      "description": "Unified Agent + reusable Go agent core."
+    },
+    {
+      "repo": "Quavon-dev/tarn-browser",
+      "url": "https://github.com/Quavon-dev/tarn-browser",
+      "evidence": "Cargo.toml (nsh-core)",
+      "discovered_at": "2026-12-10",
+      "description": "Open-source Arc & Dia alternative: a keyboard-first browser built in Rust, with vertical tabs, Spaces, split view and built-in ad and tracker blocking. No account, no telemetry. On macOS, Windows, Linux, iOS and Android."
+    },
+    {
+      "repo": "richerfu/Paws",
+      "url": "https://github.com/richerfu/Paws",
+      "evidence": "Cargo.toml (nsh-core)",
+      "discovered_at": "2026-12-10",
+      "description": "A Clash/mihomo OpenHarmony client with a native ArkUI interface, powered by meow-rs and a Rust userspace TUN stack."
+    },
+    {
+      "repo": "smelt-ai/smelt",
+      "url": "https://github.com/smelt-ai/smelt",
+      "evidence": "nsh.json",
+      "discovered_at": "2026-12-10",
+      "description": "The AI coding cockpit for macOS and Windows — a desktop workspace designed to orchestrate multiple CLI coding agents at once."
+    },
+    {
+      "repo": "sudosubin/agents.nix",
+      "url": "https://github.com/sudosubin/agents.nix",
+      "evidence": "nsh.json",
+      "discovered_at": "2026-12-10",
+      "description": "Nixpkgs overlay for AI agent skills from skills.sh and skillsdirectory.com"
+    },
+    {
+      "repo": "teng-lin/patina-iptv",
+      "url": "https://github.com/teng-lin/patina-iptv",
+      "evidence": "Cargo.toml (nsh-core)",
+      "discovered_at": "2026-12-10",
+      "description": "Open source, TiviMate inspired cross-platform IPTV player in Rust for Android Tablet, Android TV, Linux, macOS, Windows & iPad. M3U, Xtream Codes, Stalker portal, XMLTV EPG guide, VOD, catch-up TV, DVR recording, multiview & picture-in-picture."
+    },
+    {
+      "repo": "vibex-ai/vibex",
+      "url": "https://github.com/vibex-ai/vibex",
+      "evidence": "Cargo.toml (nsh-core)",
+      "discovered_at": "2026-12-10",
+      "description": "Your agents. Your workspace. Your control—from prompt to commit, desktop to mobile. Works with Codex, Claude Code, OpenCode, Pi, Grok, DeepSeek Harness, Antigravity, and many more through ACP."
+    },
+    {
+      "repo": "vicanso/diving-rs",
+      "url": "https://github.com/vicanso/diving-rs",
+      "evidence": "Cargo.toml (nsh-core)",
+      "discovered_at": "2026-12-10",
+      "description": "Exploring each layer in a docker image, it's fast and simple"
+    },
+    {
+      "repo": "vicanso/zniff",
+      "url": "https://github.com/vicanso/zniff",
+      "evidence": "Cargo.toml (nsh-core)",
+      "discovered_at": "2026-12-10",
+      "description": "Single-process HTTP(S) debugging proxy in pure Rust — native GUI, WebAssembly console, and built-in MCP server."
+    },
+    {
+      "repo": "whiskerrs/benchmarks",
+      "url": "https://github.com/whiskerrs/benchmarks",
+      "evidence": "nsh.json",
+      "discovered_at": "2026-12-10",
+      "description": "The same shop app built by an AI in six cross-platform frameworks, measured on an iPhone"
+    },
+    {
+      "repo": "wjyugutou/mouse_tool",
+      "url": "https://github.com/wjyugutou/mouse_tool",
+      "evidence": "nsh.json",
+      "discovered_at": "2026-12-10",
+      "description": "基于 NSH 的 Windows 无线鼠标电量监控工具，支持通过 HID 协议读取鼠标电量，提供系统托盘显示、开机自启、自动更新与可扩展的设备插件架构。"
+    },
+    {
+      "repo": "xhofe/navidog",
+      "url": "https://github.com/xhofe/navidog",
+      "evidence": "nsh.json",
+      "discovered_at": "2026-12-10",
+      "description": "An open-source alternative to Navicat, built with nsh."
+    },
+    {
+      "repo": "yee94/yuri",
+      "url": "https://github.com/yee94/yuri",
+      "evidence": "nsh.json",
+      "discovered_at": "2026-12-10",
+      "description": "OpenCode2-powered AI workspace for coding, assistants, and scheduled tasks. Work on desktop, continue on mobile."
+    },
+    {
+      "repo": "yet-another-ai/deskfleet",
+      "url": "https://github.com/yet-another-ai/deskfleet",
+      "evidence": "Cargo.toml (nsh-core)",
+      "discovered_at": "2026-12-10",
+      "description": ""
+    },
+    {
+      "repo": "zsakvo/haiku",
+      "url": "https://github.com/zsakvo/haiku",
+      "evidence": "nsh.json",
+      "discovered_at": "2026-12-10",
+      "description": "基于 nsh 实现的跨平台的多源音乐播放器"
+    }
+  ]
+}
