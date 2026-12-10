@@ -150,7 +150,7 @@ function xml(text: string): string {
 }
 
 function rss(title: string, items: TrackedItem[]): string {
-  const origin = process.env.SITE_URL ?? 'https://qreta-studio.github.io/awesome-nsh';
+  const origin = process.env.SITE_URL ?? 'https://qretadev.github.io/awesome-nsh';
   const entries = items
     .slice(0, 50)
     .map(

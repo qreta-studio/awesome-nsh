@@ -21,7 +21,7 @@
       }
     ],
     "exclude": [
-      "qreta-studio/awesome-nsh"
+      "qretadev/awesome-nsh"
     ]
   },
   "web": {

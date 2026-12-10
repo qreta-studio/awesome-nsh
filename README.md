@@ -4,7 +4,7 @@
 
 Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust. Write an app in TSX, extend it with Rust, or write the whole app in Rust; each platform draws with its own native views.
 
-Browse the list at <https://qreta-studio.github.io/awesome-nsh/>.
+Browse the list at <https://qretadev.github.io/awesome-nsh/>.
 
 Sections:
 
@@ -23,7 +23,7 @@ Sections:
 
 **Uncurated** holds repositories found automatically that nobody has reviewed yet. Adding one to a curated section approves it and removes it from Uncurated.
 
-**Releases** and **News** update automatically as upstream projects publish. Both are available as RSS feeds: [releases](https://qreta-studio.github.io/awesome-nsh/releases.xml) and [news](https://qreta-studio.github.io/awesome-nsh/news.xml).
+**Releases** and **News** update automatically as upstream projects publish. Both are available as RSS feeds: [releases](https://qretadev.github.io/awesome-nsh/releases.xml) and [news](https://qretadev.github.io/awesome-nsh/news.xml).
 
 ## Contributing
 
