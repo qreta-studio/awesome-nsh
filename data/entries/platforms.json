@@ -1,0 +1,22 @@
+{
+  "id": "platforms",
+  "title": "Platforms and integrations",
+  "order": 3,
+  "items": [
+    {
+      "name": "nsh-platform-harmonyos",
+      "url": "https://github.com/huacnlee/nsh-platform-harmonyos",
+      "description": "NSH for HarmonyOS."
+    },
+    {
+      "name": "nsh-platform-miniprogram",
+      "url": "https://github.com/huacnlee/nsh-platform-miniprogram",
+      "description": "Run NSH apps in WeChat Mini Programs (demonstration platform)."
+    },
+    {
+      "name": "nsh-platform-tizen",
+      "url": "https://github.com/teng-lin/nsh-platform-tizen",
+      "description": "NSH on Samsung Tizen TVs: Rust UI in WebAssembly with a DOM renderer and AVPlay."
+    }
+  ]
+}

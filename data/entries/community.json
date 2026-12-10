@@ -1,0 +1,17 @@
+{
+  "id": "community",
+  "title": "Community",
+  "order": 7,
+  "items": [
+    {
+      "name": "Issues",
+      "url": "https://github.com/longbridge/nsh/issues",
+      "description": "Bugs and feature requests for the framework."
+    },
+    {
+      "name": "Contributing to this list",
+      "url": "CONTRIBUTING.md",
+      "description": "Add a resource or a news source."
+    }
+  ]
+}

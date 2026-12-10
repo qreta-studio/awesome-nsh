@@ -1,0 +1,37 @@
+{
+  "id": "official",
+  "title": "Official",
+  "order": 1,
+  "items": [
+    {
+      "name": "nsh.dev",
+      "url": "https://nsh.dev",
+      "description": "The official site: guides, reference and live demos."
+    },
+    {
+      "name": "longbridge/nsh",
+      "url": "https://github.com/longbridge/nsh",
+      "description": "The framework and the `nsh` CLI."
+    },
+    {
+      "name": "Installation",
+      "url": "https://nsh.dev/docs/installation",
+      "description": "Every way to install `nsh`: script, Homebrew, MacPorts, PowerShell and from source."
+    },
+    {
+      "name": "Goals and design principles",
+      "url": "https://nsh.dev/docs/goals",
+      "description": "How NSH draws the line between shared behavior and app-owned design."
+    },
+    {
+      "name": "llms.txt",
+      "url": "https://nsh.dev/llms.txt",
+      "description": "Model-readable documentation for AI agents."
+    },
+    {
+      "name": "@native_shell",
+      "url": "https://x.com/native_shell",
+      "description": "Updates on X."
+    }
+  ]
+}

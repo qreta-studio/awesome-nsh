@@ -1,0 +1,55 @@
+---
+import { loadEntries } from '../lib/entries';
+import '../styles/global.css';
+
+// Dynamic on purpose: the JSON under data/entries is read on every request,
+// so editing a file updates the site without a rebuild.
+export const prerender = false;
+
+const sections = await loadEntries();
+const total = sections.reduce((count, section) => count + section.items.length, 0);
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="A curated list of Native Shell (NSH) resources." />
+    <title>Awesome NSH</title>
+  </head>
+  <body>
+    <header>
+      <p class="eyebrow">awesome-nsh</p>
+      <h1>Native Shell resources</h1>
+      <p class="lede">
+        {total} entries across {sections.length} sections, read from <code>data/entries/*.json</code> at request time.
+      </p>
+      <nav>
+        {sections.map((section) => <a href={`#${section.id}`}>{section.title}</a>)}
+      </nav>
+    </header>
+    <main>
+      {
+        sections.map((section) => (
+          <section id={section.id}>
+            <h2>{section.title}</h2>
+            <ul>
+              {section.items.map((item) => (
+                <li>
+                  <a href={item.url}>{item.name}</a>
+                  {item.description && <span class="description"> - {item.description}</span>}
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))
+      }
+    </main>
+    <footer>
+      <p>
+        The same data as JSON: <a href={`${import.meta.env.BASE_URL}api/entries.json`}>api/entries.json</a>.
+        Native Shell lives at <a href="https://nsh.dev">nsh.dev</a>.
+      </p>
+    </footer>
+  </body>
+</html>

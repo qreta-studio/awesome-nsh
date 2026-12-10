@@ -1,0 +1,77 @@
+{
+  "id": "components",
+  "title": "Components and libraries",
+  "order": 4,
+  "items": [
+    {
+      "name": "nsh-longbridge",
+      "url": "https://github.com/longbridge/nsh-longbridge",
+      "description": "One Rust implementation of a component library for TSX and Rust apps, with a neutral look customizable through design tokens."
+    },
+    {
+      "name": "nsh-icon",
+      "url": "https://github.com/native-shell/nsh-icon",
+      "description": "Icons for NSH apps from popular icon sets."
+    },
+    {
+      "name": "nsh-omarchy",
+      "url": "https://github.com/native-shell/nsh-omarchy",
+      "description": "Omarchy-style looks for NSH apps."
+    },
+    {
+      "name": "nsh-system-controls",
+      "url": "https://github.com/native-shell/nsh-system-controls",
+      "description": "The system's segmented control, switch and date/time picker, as an nshm."
+    },
+    {
+      "name": "nsh-oauth2",
+      "url": "https://github.com/native-shell/nsh-oauth2",
+      "description": "OAuth 2 sign-in sessions: ASWebAuthenticationSession on iOS, Custom Tab on Android, the system browser on desktops."
+    },
+    {
+      "name": "nsh-richtext",
+      "url": "https://github.com/huacnlee/nsh-richtext",
+      "description": "Rich text for NSH apps."
+    },
+    {
+      "name": "nsh-shadcn",
+      "url": "https://github.com/caoxing9/nsh-shadcn",
+      "description": "shadcn/ui components for NSH, in Rust."
+    },
+    {
+      "name": "nsh-ui-sdk",
+      "url": "https://github.com/realmorrisliu/nsh-ui-sdk",
+      "description": "Composable headless UI behaviors and a semantic runtime agent bridge."
+    },
+    {
+      "name": "shadcn-nsh",
+      "url": "https://github.com/aningdev/shadcn-nsh",
+      "description": "Styled UI for NSH on `nsh/base`, with Apple, Material, WinUI, shadcn and other themes, as a TSX nshm."
+    },
+    {
+      "name": "nsh-py",
+      "url": "https://github.com/lucianosrp/nsh-py",
+      "description": "Native UIs in plain Python, powered by NSH."
+    },
+    {
+      "name": "nsh-ghostty",
+      "url": "https://github.com/richerfu/nsh-ghostty",
+      "description": "A ghostty-vt terminal emulation engine for NSH."
+    },
+    {
+      "name": "nsh_erika",
+      "url": "https://github.com/KOPZWMZ/nsh_erika",
+      "description": "A native video component for NSH bridging the erika playback core: hardware decoding, libass subtitles and danmaku."
+    },
+    {
+      "name": "a2ui-nsh",
+      "url": "https://github.com/yerlytech/a2ui-nsh",
+      "description": "An A2UI 1.0 renderer for NSH: agent-described interfaces as native controls on desktop, web and terminal."
+    },
+    {
+      "name": "nsh-screen-guard",
+      "url": "https://github.com/yerly-tech/nsh-screen-guard",
+      "description": "Keeps sensitive NSH screens out of screenshots, recordings and tapjacking (an nshm)."
+    }
+  ]
+}
