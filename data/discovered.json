@@ -194,7 +194,7 @@
       "url": "https://github.com/iFence/steward",
       "evidence": "Cargo.toml (nsh-core)",
       "discovered_at": "2026-12-10",
-      "description": "Steward is a small, polished launcher and plugin platform for Windows, built with Rust, GPUI, and gpui-component."
+      "description": "Steward is a small, polished launcher and plugin platform for Windows, built with Rust, GPUI, and gpui-kit."
     },
     {
       "repo": "is-a-dev/register",
@@ -265,6 +265,13 @@
       "evidence": "nsh.json",
       "discovered_at": "2026-12-10",
       "description": "Builds of the Remux client for Android, macOS, Windows and Linux"
+    },
+    {
+      "repo": "nicholastmosher/galvanized",
+      "url": "https://github.com/nicholastmosher/galvanized",
+      "description": "A local-first, peer-to-peer app platform, based on Zed",
+      "evidence": "nsh.json",
+      "discovered_at": "2026-12-11"
     },
     {
       "repo": "nix-community/flake-nimble",

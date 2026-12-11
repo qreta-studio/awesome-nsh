@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "gh-repo:native-shell/setup-nsh",
+      "kind": "repo",
+      "source": "GitHub",
+      "repo": "native-shell/setup-nsh",
+      "title": "native-shell/setup-nsh",
+      "url": "https://github.com/native-shell/setup-nsh",
+      "summary": "A fast, zero-dependency GitHub Action to install the NSH CLI and runtime components on Linux, macOS, and Windows.",
+      "published_at": "2026-12-10T10:27:30Z"
+    },
+    {
       "id": "gh-release:native-shell/nsh-system-controls:v0.3.0:2026-12-10",
       "kind": "release",
       "source": "GitHub",
