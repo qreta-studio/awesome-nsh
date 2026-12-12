@@ -267,6 +267,13 @@
       "description": "Builds of the Remux client for Android, macOS, Windows and Linux"
     },
     {
+      "repo": "madcodelife/jot",
+      "url": "https://github.com/madcodelife/jot",
+      "description": "Quick notes and to-dos for macOS: double-press ⌥ to find or jot, plain Markdown files shared with your AI apps",
+      "evidence": "nsh.json",
+      "discovered_at": "2026-12-12"
+    },
+    {
       "repo": "nicholastmosher/galvanized",
       "url": "https://github.com/nicholastmosher/galvanized",
       "description": "A local-first, peer-to-peer app platform, based on Zed",
@@ -283,7 +290,7 @@
     {
       "repo": "nsgo-dev/nsgo",
       "url": "https://github.com/nsgo-dev/nsgo",
-      "evidence": "Cargo.toml (nsh-core)",
+      "evidence": "Cargo.toml (nsh-core) + nsh.json",
       "discovered_at": "2026-12-10",
       "description": "A cross-platform native UI engine with a Go backend: write apps in Go with signals, memos and flexbox layout, and each platform draws with its own native views — iOS and its App Clips, tvOS, watchOS, macOS, Windows, Android, Linux and the web, and experimentally HarmonyOS, WeChat, QQ, Alipay and Douyin mini programs and WeChat and Douyin mini games"
     },

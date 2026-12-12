@@ -698,6 +698,16 @@
       "published_at": "2026-10-23T16:57:42Z"
     },
     {
+      "id": "gh-repo:ywenhao/gomoku",
+      "kind": "repo",
+      "source": "GitHub",
+      "repo": "ywenhao/gomoku",
+      "title": "ywenhao/gomoku",
+      "url": "https://github.com/ywenhao/gomoku",
+      "summary": "跨平台弈境 · Native Shell (nsh.dev) · Windows / Android / iOS / Web",
+      "published_at": "2026-10-23T04:17:09Z"
+    },
+    {
       "id": "hn:50195330",
       "kind": "news",
       "source": "Hacker News",
